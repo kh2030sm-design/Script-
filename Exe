@@ -1,0 +1,19 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+local Window = Library.CreateLib("البرق الزرق", "DarkTheme")
+local Tab = Window:NewTab("TabName")
+local Section = Tab:NewSection("Section Name")
+Section:NewButton("doors", "doors", function()
+    print("Clicked")loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Vynixius/main/Loader.lua"))()
+end)
+
+Section:NewButton("طيران", "طيران", function()
+    print("Clicked")loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-fly-45749"))()
+end)
+
+Section:NewButton("coolgui", "ButtonInfo", function()
+    print("Clicked")loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-c00lgui-by-team-cCXR-69932"))()
+end)
+
+Section:NewButton("اسكربت موفيد", "ButtonInfo", function()
+    print("Clicked")loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-The-H-U-B-61747"))()
+end)
